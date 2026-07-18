@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Purchase Register'
+define service ZSD_PURCHASE_REGISTER {
+  expose ZC_PURCHASE_REGISTER;
+}

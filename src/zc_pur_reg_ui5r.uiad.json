@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Purchase Register"
+  },
+  "ui5AppDetails": {
+    "appId": "zcpurreg"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_C6CC3D352571E04D7266E1DC4FA3453E483D1ADB_TM",
+    "semanticObject": "PurchaseRegister",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_C6CC3D352571E04D7266E1DC4FA3453E483D1ADB_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Purchase Register",
+        "icon": "sap-icon://sales-order-"
+      }
+    }
+  ]
+}
